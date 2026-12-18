@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "MIT App Inventor Tutorials",
+    "category": "Mobile Dev",
+    "url": "https://appinventor.mit.edu/explore/ai2/tutorials"
+  },
+  {
+    "id": 2,
+    "title": "MDN Web Docs (HTML, CSS, JS)",
+    "category": "Web Dev",
+    "url": "https://developer.mozilla.org/"
+  },
+  {
+    "id": 3,
+    "title": "Digital Safety Toolkit",
+    "category": "Safety",
+    "url": "https://www.unwomen.org/"
+  }
+]

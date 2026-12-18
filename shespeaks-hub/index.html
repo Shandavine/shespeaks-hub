@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SheSpeaks Hub | AGCCI Community</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#6d28d9" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>SheSpeaks Hub</h1>
+    <p>Empowering voices, tracking wellness, and sharing resources.</p>
+    <nav>
+      <a href="#stories">Stories</a>
+      <a href="#mood-tracker">Mood Buddy</a>
+      <a href="#resources">Resources</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Module 4: Interactive Mood Buddy -->
+    <section id="mood-tracker" class="card">
+      <h2>My Mood Buddy</h2>
+      <p>How are you feeling today? Select a mood to get an affirmation:</p>
+      <div class="mood-buttons">
+        <button data-mood="inspired">Inspired</button>
+        <button data-mood="calm">Calm</button>
+        <button data-mood="stressed">Stressed</button>
+        <button data-mood="proud">Proud</button>
+      </div>
+      <p id="mood-output" aria-live="polite"></p>
+    </section>
+
+    <!-- Module 5 & 6: JSON & REST API Feed -->
+    <section id="stories" class="card">
+      <h2>Featured Community Stories</h2>
+      <button id="load-stories-btn">Refresh Live Stories</button>
+      <div id="stories-container" class="grid"></div>
+    </section>
+
+    <!-- Module 5: Local JSON Resources -->
+    <section id="resources" class="card">
+      <h2>Tech & Safety Resources</h2>
+      <ul id="resources-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by AGCCI Innovators &bull; 2026</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
